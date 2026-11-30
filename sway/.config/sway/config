@@ -50,10 +50,8 @@ set $workspace10 10:X
 #
 output * background $wallpaper fill
 #
-# Display configuration:
+# Display configuration: Check config.local
 #
-output eDP-1 resolution 1920x1080 position -1920,0
-output HDMI-A-1 resolution 1920x1080 position 0,0
 
 # Rotate screen to portrait mode
 #output HDMI-A-1 transform 270
@@ -321,3 +319,4 @@ bar {
 #}
 
 include /etc/sway/config.d/*
+include ~/.config/sway/config.local
