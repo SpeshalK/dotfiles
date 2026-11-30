@@ -1,0 +1,20 @@
+data.location=~/.task
+weekstart=monday
+
+# Show at most ten tasks
+report.next.filter=status:pending -WAITING limit:10
+
+# Readable reds for deadlines
+color.due=bold red
+color.due.today=bold red
+color.overdue=bold underline red
+color.uda.priority.H=bold black on color223
+color.blocked=bold color233
+
+# Dependencies: dim what you can't act on yet, no highlight on the rest
+color.blocked=color245
+color.blocking=
+
+# Keep the courses at the bottom
+urgency.user.project.cpp.coefficient=-2
+urgency.user.project.mpi.coefficient=-2
