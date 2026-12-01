@@ -30,7 +30,8 @@ set $swaylock ~/.config/sway/swayscripts/swaylock/locker.sh
 set $wallpaper ~/Pictures/Wallpapers/blue-grain.jpg
 # Outputs
 set $screen1 eDP-1
-set $screen2 HDMI-A-1
+#set $screen2 HDMI-A-1
+set $screen2 "HP Inc. HP 527pm 1H36130Y94"
 
 # Workspaces:
 set $workspace1  1:I
