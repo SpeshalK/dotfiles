@@ -41,6 +41,7 @@ require("lazy").setup({
     { "nvim-tree/nvim-web-devicons" },
     { "echasnovski/mini.map" },
     { "kylechui/nvim-surround", version = "*", opts = {} },
+    { "windwp/nvim-autopairs", event = "InsertEnter", opts = {} },
 
     -- Julia support only where julia is installed (personal machine)
     { "JuliaEditorSupport/julia-vim", cond = vim.fn.executable("julia") == 1 },
