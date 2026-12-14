@@ -17,6 +17,10 @@ vim.lsp.config("lua_ls", {
     },
 })
 
+vim.lsp.config("julials", {
+    cmd_env = { JULIAUP_CHANNEL = "1.12" },
+})
+
 vim.lsp.config("pyright", {
     settings = {
         python = {

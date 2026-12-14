@@ -75,6 +75,10 @@ alias ssh='TERM=xterm-256color ssh'
 alias open='xdg-open'
 alias trim='mogrify -trim'
 
+
+# PROJECT SPECIFIC (DELETE AFTER)
+alias nvjl='cd ~/Work/QSL/Projects/NV_sim/projects/PulsePol/MPS && julia --project=. -L repl_setup.jl'
+
 # git add, commit & push: acp "commit message"
 function acp() {
   git add .
@@ -129,3 +133,14 @@ ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=red'
 
 #======= PROMPT (must be last) =======#
 eval "$(starship init zsh)"
+
+# >>> juliaup initialize >>>
+
+# !! Contents within this block are managed by juliaup !!
+
+path=("${HOME}/.juliaup/bin" $path)
+export PATH
+# Tab completion for juliaup and julia channel selection
+[ -f "${HOME}/.julia/juliaup/completions/zsh.zsh" ] && source "${HOME}/.julia/juliaup/completions/zsh.zsh"
+
+# <<< juliaup initialize <<<
