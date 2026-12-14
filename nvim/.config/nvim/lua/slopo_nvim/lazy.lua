@@ -15,7 +15,7 @@ require("lazy").setup({
 
     -- File searching
     { "nvim-telescope/telescope.nvim", dependencies = { "nvim-lua/plenary.nvim" } },
-    { "ThePrimeagen/harpoon", dependencies = { "nvim-lua/plenary.nvim" } },
+    { "ThePrimeagen/harpoon", branch = "harpoon2", dependencies = { "nvim-lua/plenary.nvim" } },
 
     -- LSP, completion, snippets (configured in after/plugin/lsp.lua)
     { "mason-org/mason.nvim" },
